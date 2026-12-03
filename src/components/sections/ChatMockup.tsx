@@ -43,7 +43,7 @@ function botReply(text: string): string {
   if (/(halo|hai|hi|pagi|siang|sore|malam|assalam)/.test(t))
     return "Halo kak! 👋 Ada yang bisa dibantu? Mau tanya produk, harga, atau cara order?";
   if (/(harga|berapa|price|biaya|tarif)/.test(t))
-    return "Paket mulai Rp199rb/bulan kak 😊 Mau saya kirimkan detail tiap paketnya?";
+    return "Kaos polos putih Rp60.000 per buah, Kak. Mau ukuran apa?";
   if (/(stok|ready|tersedia|warna|ukuran|size)/.test(t))
     return "Barangnya ready kak ✅ Mau langsung saya buatkan pesanannya?";
   if (/(order|beli|pesan|checkout|mau ambil)/.test(t))
@@ -115,10 +115,9 @@ export function ChatMockup() {
 
   useEffect(() => () => clearTimeout(replyTimer.current), []);
 
-  function handleSend(e: React.FormEvent) {
-    e.preventDefault();
-    const text = input.trim();
-    if (!text || typing) return;
+  function sendMessage(message: string) {
+    const text = message.trim();
+    if (!text || (live && typing)) return;
     if (!live) track("demo_used");
 
     const base = live ? messages : [];
@@ -133,7 +132,7 @@ export function ChatMockup() {
   }
 
   return (
-    <div className="relative mx-auto w-full max-w-[360px] overflow-hidden rounded-2xl border border-border-2 bg-bg-2 shadow-card-hover lg:ml-auto lg:mr-0">
+    <div id="contoh-chat" className="relative mx-auto w-full max-w-[360px] overflow-hidden rounded-2xl border border-border-2 bg-bg-2 shadow-card-hover lg:ml-auto lg:mr-0">
       {/* header */}
       <div className="flex items-center gap-3 border-b border-border bg-bg-3/80 px-4 py-3">
         <div className="grid h-9 w-9 place-items-center rounded-full bg-gradient-to-br from-accent to-indigo text-sm font-bold text-black">
@@ -143,7 +142,7 @@ export function ChatMockup() {
           <div className="text-[13.5px] font-semibold text-fg">Nexflow Bot</div>
           <div className="mt-0.5 flex items-center gap-1.5 text-[11px] text-accent">
             <span className="h-1.5 w-1.5 rounded-full bg-accent" />
-            Online
+            Demo interaktif · Toko kaos
           </div>
         </div>
       </div>
@@ -151,7 +150,9 @@ export function ChatMockup() {
       {/* body */}
       <div
         ref={bodyRef}
-        aria-hidden
+        role="log"
+        aria-label="Percakapan contoh toko"
+        aria-live={live ? "polite" : "off"}
         className="flex max-h-[268px] min-h-[268px] flex-col gap-2 overflow-y-auto p-4"
       >
         {messages.map((m, i) => (
@@ -162,9 +163,11 @@ export function ChatMockup() {
         {typing && <TypingBubble />}
       </div>
 
-      {/* interactive input */}
+      {!live && (
+        <button type="button" className="mx-4 mb-3 rounded-full border border-accent/40 px-3 py-2 text-xs text-accent" onClick={() => sendMessage("Kaos putih ukuran M masih ada?")}>Kaos putih ukuran M masih ada?</button>
+      )}
       <form
-        onSubmit={handleSend}
+        onSubmit={(event) => { event.preventDefault(); sendMessage(input); }}
         className="flex items-center gap-2 border-t border-border bg-bg-3/80 p-2"
       >
         <input
@@ -177,7 +180,7 @@ export function ChatMockup() {
         />
         <button
           type="submit"
-          disabled={typing}
+          disabled={live && typing}
           aria-label="Kirim pesan"
           className="grid h-8 w-8 shrink-0 place-items-center rounded-full bg-accent text-black transition-transform duration-200 hover:scale-105 active:scale-95 disabled:opacity-50 disabled:hover:scale-100"
         >

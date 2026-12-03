@@ -12,13 +12,13 @@ export function HowItWorks() {
           eyebrow="Cara Kerja"
           title={
             <>
-              Tiga Langkah, Bisnis{" "}
+              Dari konsultasi sampai{" "}
               <span className="font-instrument font-normal italic text-gradient">
-                Auto-Pilot
+                bot aktif
               </span>
             </>
           }
-          desc="Tidak perlu keahlian teknis. Tim kami yang handle semuanya dari awal hingga live."
+          desc="Tidak perlu keahlian teknis. Tim Nexflow menyiapkan alur chat dan integrasi sesuai kebutuhan tokomu."
         />
         <div className="relative grid gap-10 sm:grid-cols-3 sm:gap-6">
           {/* drawn flow connector (desktop) — draws itself on scroll */}

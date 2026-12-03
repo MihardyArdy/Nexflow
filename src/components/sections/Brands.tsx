@@ -35,14 +35,14 @@ export function Brands() {
       className="border-y border-border bg-bg-2 py-9"
     >
       <p className="mb-7 px-5 text-center font-mono text-[11px] font-semibold uppercase tracking-[0.2em] text-fg-subtle">
-        Terhubung dengan platform yang sudah kamu pakai
+        Platform yang bisa dihubungkan · integrasi mengikuti paket
       </p>
       <div className="group relative overflow-hidden mask-fade-x">
         <ul className="flex w-max will-change-transform animate-marquee items-center gap-20 group-hover:[animation-play-state:paused]">
           {items.map((brand, i) => {
             const logo = LOGOS[brand];
             return (
-              <li key={i} className="flex shrink-0 items-center">
+              <li aria-hidden={i >= BRANDS.length || undefined} key={i} className="flex shrink-0 items-center">
                 <Image
                   src={logo.src}
                   alt={`Logo ${brand}`}

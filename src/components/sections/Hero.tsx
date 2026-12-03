@@ -23,17 +23,15 @@ export function Hero() {
             <Reveal>
               <span className="inline-flex items-center gap-2 rounded-full border border-accent/30 bg-accent/10 px-3 py-1.5 text-[12.5px] font-semibold text-accent">
                 <Zap size={13} className="fill-accent" />
-                Otomatisasi UMKM Modern
+                Asisten WhatsApp untuk UMKM
               </span>
             </Reveal>
 
             <Reveal delay={80}>
               <h1 className="mt-5 text-display-1">
-                Bisnis Kamu
-                <br />
-                Masih{" "}
+                Chat toko terbalas{" "}
                 <span className="font-instrument font-normal italic text-gradient">
-                  Manual?
+                  meski sudah tutup.
                 </span>
               </h1>
             </Reveal>
@@ -60,10 +58,10 @@ export function Hero() {
                   </span>
                 </a>
                 <a
-                  href="#demo"
+                  href="#contoh-chat"
                   className={buttonClass({ variant: "ghost", size: "lg" })}
                 >
-                  Minta Demo Gratis
+                  Coba contoh chat
                 </a>
               </div>
             </Reveal>

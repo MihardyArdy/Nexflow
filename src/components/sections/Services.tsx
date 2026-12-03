@@ -45,7 +45,7 @@ export function Services() {
                 </span>
               </div>
 
-              <h3 className="text-[22px] font-bold text-fg mb-2">{main.title}</h3>
+              <h3 className="text-[22px] font-bold text-fg mb-2"><span id="layanan-01">{main.title}</span></h3>
               <p className="text-[15px] leading-relaxed text-fg-muted max-w-[520px] mb-5">
                 {main.desc}
               </p>
@@ -85,7 +85,7 @@ export function Services() {
                       <div>
                         <div className="flex items-center justify-between gap-2">
                           <h3 className="text-[16px] font-semibold text-fg">
-                            {s.title}
+                            <span id={`layanan-${s.num}`}>{s.title}</span>
                           </h3>
                           <span className="font-mono text-[10px] font-semibold tracking-widest text-fg-subtle">
                             {s.num}

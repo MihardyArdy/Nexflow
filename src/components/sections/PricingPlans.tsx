@@ -64,7 +64,7 @@ export function PricingPlans() {
               {plan.featured && (
                 <>
                   <span className="absolute -top-3 left-1/2 -translate-x-1/2 whitespace-nowrap rounded-full bg-accent px-3 py-1 font-mono text-[10.5px] font-bold uppercase tracking-wider text-black shadow-glow">
-                    Paling Populer
+                    Untuk follow-up
                   </span>
                   <div
                     className="pointer-events-none absolute inset-0 -z-10 rounded-2xl bg-[radial-gradient(closest-side,rgba(16,185,129,0.12),transparent)]"
@@ -90,7 +90,7 @@ export function PricingPlans() {
                 </div>
                 {yearly && (
                   <div className="mt-2 flex flex-wrap items-center gap-2">
-                    <span className="text-xs text-fg-subtle">
+                    <span className="text-sm text-fg-muted">
                       dibayar {plan.priceYearlyTotal}/tahun
                     </span>
                     <span className="rounded-full bg-accent/15 px-2 py-0.5 font-mono text-[10px] font-bold text-accent">
@@ -100,7 +100,7 @@ export function PricingPlans() {
                 )}
               </div>
               <p className="mt-2 border-b border-border pb-5 font-mono text-xs text-fg-subtle">
-                {plan.setup}
+                {plan.setup} · {plan.setupTime}
               </p>
 
               <ul className="my-6 flex flex-1 flex-col gap-3">
@@ -131,7 +131,7 @@ export function PricingPlans() {
               </ul>
 
               <a
-                href={waLink(plan.waMessage)}
+                href={waLink(`${plan.waMessage}, periode ${yearly ? "tahunan" : "bulanan"}. Mohon rincian biaya awal dan jadwal tagihannya.`)}
                 target="_blank"
                 rel="noopener noreferrer"
                 className={buttonClass({

@@ -93,13 +93,13 @@ export function Footer() {
               href="/privacy"
               className="transition-colors duration-200 hover:text-fg"
             >
-              Privacy
+              Kebijakan Privasi
             </a>
             <a
               href="/terms"
               className="transition-colors duration-200 hover:text-fg"
             >
-              Terms
+              Ketentuan Layanan
             </a>
           </div>
         </div>

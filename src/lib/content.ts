@@ -10,9 +10,6 @@ import {
   Zap,
   Headset,
   TrendingUp,
-  Lock,
-  Rocket,
-  Handshake,
   Brain,
   Send,
   BellRing,
@@ -39,43 +36,12 @@ export const STATS: Stat[] = [
   { value: "30 hari", label: "Coba gratis" },
 ];
 
-/* --------------------------- Founding client -------------------------- */
-/** Perks for the honest "be our first client" reframe of the proof section. */
-export interface FoundingPerk {
-  icon: LucideIcon;
-  title: string;
-  desc: string;
-}
-
-export const FOUNDING_PERKS: FoundingPerk[] = [
-  {
-    icon: Lock,
-    title: "Harga early-bird terkunci",
-    desc: "Mulai Rp199k/bulan, terkunci selamanya — gak ikut naik saat harga publik naik.",
-  },
-  {
-    icon: Rocket,
-    title: "Prioritas setup & onboarding",
-    desc: "Antrian setup paling depan. Sistem kamu saya bangun dan live duluan.",
-  },
-  {
-    icon: Handshake,
-    title: "Akses langsung ke founder",
-    desc: "Setiap chat setup langsung ke saya — dari awal sampai sistem kamu jalan.",
-  },
-];
-
 /* ----------------------------- Navigation ----------------------------- */
-// Order must match the on-page section order (Testimoni renders before Harga),
-// so scroll-spy highlights and anchor jumps stay in sequence.
 export const NAV_LINKS = [
-  { label: "Masalah", href: "#masalah" },
   { label: "Layanan", href: "#layanan" },
   { label: "Cara Kerja", href: "#cara" },
-  { label: "Testimoni", href: "#testi" },
   { label: "Harga", href: "#harga" },
   { label: "FAQ", href: "#faq" },
-  { label: "Demo", href: "#demo" },
 ] as const;
 
 /* ------------------------------- Hero --------------------------------- */
@@ -88,7 +54,7 @@ export const HERO_CHAT: ChatMessage[] = [
   { side: "in", text: "Halo! Saya mau order 2 kaos polos putih size M 🙏" },
   { side: "out", text: "Halo kak! Barangnya ready ✅ Total: Rp120.000. Lanjut bayar?" },
   { side: "in", text: "Iya lanjut, transfer BCA ya" },
-  { side: "out", text: "Siap, pembayaran dikonfirmasi 🎉 BCA 1234567890 a/n Toko Nexflow." },
+  { side: "out", text: "Siap, Kak. Totalnya Rp120.000. Pesanan menunggu pembayaran. Setelah transfer terverifikasi, kami lanjutkan prosesnya." },
 ];
 
 /* ------------------------------ Brands -------------------------------- */
@@ -153,7 +119,7 @@ export const SERVICES: Service[] = [
   {
     num: "02",
     icon: Target,
-    title: "Lead Grading & Follow-up",
+    title: "Prioritas calon pembeli",
     desc: "Bot otomatis menilai setiap prospek yang masuk — mana yang serius beli, mana yang masih ragu. Follow-up terjadwal dikirim otomatis sampai deal closed.",
     features: [
       "Auto-grade leads berdasarkan respons",
@@ -165,7 +131,7 @@ export const SERVICES: Service[] = [
   {
     num: "03",
     icon: Sunrise,
-    title: "Daily Business Briefing",
+    title: "Ringkasan harian di WhatsApp",
     desc: "Setiap pagi, laporan bisnis langsung masuk ke WhatsApp kamu — ringkasan order, lead baru, follow-up pending, dan performa bot kemarin.",
     features: [
       "Laporan order harian otomatis",
@@ -192,7 +158,7 @@ export const ADVANTAGES: Advantage[] = [
   {
     icon: Zap,
     title: "Setup Cepat, Tanpa Ribet",
-    desc: "Live dalam 1-3 hari kerja. Tidak perlu tim IT — kami yang setup semuanya dari awal sampai jalan.",
+    desc: "Waktu setup mengikuti paket yang dipilih. Tidak perlu tim IT — kami yang setup semuanya dari awal sampai jalan.",
   },
   {
     icon: Headset,
@@ -202,7 +168,7 @@ export const ADVANTAGES: Advantage[] = [
   {
     icon: TrendingUp,
     title: "Harga Terjangkau, ROI Jelas",
-    desc: "Mulai Rp199.000/bulan — hemat 6+ jam kerja per hari. Coba gratis 30 hari, tidak perlu kartu kredit.",
+    desc: "Mulai Rp199.000/bulan — simulasikan waktu yang bisa kamu hemat. Coba gratis 30 hari, tidak perlu kartu kredit.",
   },
 ];
 
@@ -217,19 +183,19 @@ export interface Step {
 export const STEPS: Step[] = [
   {
     num: "01",
-    day: "Hari 1",
+    day: "Konsultasi",
     title: "Konsultasi Gratis",
     desc: "Ceritakan kebutuhan bisnis kamu. Tim kami merancang solusi otomatisasi yang tepat sasaran.",
   },
   {
     num: "02",
-    day: "Hari 2–3",
+    day: "Persiapan",
     title: "Setup & Integrasi",
     desc: "Kami setup sistem, integrasi platform, dan konfigurasi bot. Kamu tidak perlu menyentuh kode.",
   },
   {
     num: "03",
-    day: "Hari 4+",
+    day: "Aktivasi",
     title: "Live & Pantau",
     desc: "Sistem berjalan otomatis 24/7. Kamu cukup pantau laporan di WhatsApp dan fokus mengembangkan bisnis.",
   },
@@ -252,6 +218,7 @@ export interface Plan {
   /** Annual saving vs paying monthly, e.g. "Rp 480.000". */
   priceYearlySave: string;
   setup: string;
+  setupTime: string;
   features: PlanFeature[];
   cta: string;
   waMessage: string;
@@ -267,6 +234,7 @@ export const PLANS: Plan[] = [
     priceYearlyTotal: "Rp 1.908.000",
     priceYearlySave: "Rp 480.000",
     setup: "Setup Gratis",
+    setupTime: "1 hari kerja",
     features: [
       { label: "AI WhatsApp Assistant (dasar)", included: true },
       { label: "Unlimited auto-reply 24/7", included: true },
@@ -274,7 +242,7 @@ export const PLANS: Plan[] = [
       { label: "Support WA prioritas", included: true },
       { label: "Coba gratis 30 hari", included: true },
       { label: "Deteksi & notif lead panas", included: false },
-      { label: "Daily business briefing", included: false },
+      { label: "Ringkasan harian di WhatsApp", included: false },
       { label: "Custom workflow", included: false },
     ],
     cta: "Mulai Starter →",
@@ -289,11 +257,12 @@ export const PLANS: Plan[] = [
     priceYearlyTotal: "Rp 4.788.000",
     priceYearlySave: "Rp 1.200.000",
     setup: "Setup Rp 299.000",
+    setupTime: "2–3 hari kerja",
     features: [
       { label: "AI WhatsApp Assistant (full)", included: true },
       { label: "Unlimited percakapan", included: true },
-      { label: "Deteksi & notif lead panas ke owner", included: true },
-      { label: "Daily business briefing ke owner", included: true },
+      { label: "Kamu di-WA otomatis kalau ada pelanggan yang keliatan serius mau beli", included: true },
+      { label: "Ringkasan harian ke WA kamu — berapa chat masuk, siapa yang serius", included: true },
       { label: "1 nomor WhatsApp Business", included: true },
       { label: "Support WA prioritas", included: true },
       { label: "Coba gratis 30 hari", included: true },
@@ -311,6 +280,7 @@ export const PLANS: Plan[] = [
     priceYearlyTotal: "Rp 9.588.000",
     priceYearlySave: "Rp 2.400.000",
     setup: "Setup Rp 699.000",
+    setupTime: "5–7 hari kerja",
     features: [
       { label: "Semua fitur Standard", included: true },
       { label: "Deteksi intent & eskalasi lanjutan", included: true },
@@ -340,7 +310,7 @@ export const COMPARISON_ROWS: ComparisonRow[] = [
   { feature: "AI WhatsApp Assistant", values: ["Dasar", "Full", "Full"] },
   { feature: "Percakapan / bulan", values: ["Unlimited", "Unlimited", "Unlimited"] },
   { feature: "Deteksi & notif lead panas", values: [false, true, true] },
-  { feature: "Daily business briefing", values: [false, true, true] },
+  { feature: "Ringkasan harian di WhatsApp", values: [false, true, true] },
   { feature: "Nomor WhatsApp Business", values: ["1", "1", "Multi"] },
   { feature: "Deteksi intent & eskalasi", values: ["Dasar", "Standar", "Lanjutan"] },
   { feature: "Custom workflow", values: [false, false, true] },
@@ -383,7 +353,7 @@ export const FAQS: Faq[] = [
   },
   {
     q: "Apakah ada masa percobaan gratis?",
-    a: "Ya, semua paket bisa dicoba gratis selama 30 hari tanpa perlu bayar apapun. Hubungi kami via WhatsApp untuk mulai trial sekarang.",
+    a: "Ya, semua paket bisa dicoba gratis selama 30 hari tanpa kartu kredit. Hubungi kami via WhatsApp untuk mulai trial sekarang.",
   },
 ];
 
@@ -392,15 +362,15 @@ export const FOOTER_COLUMNS = [
   {
     title: "Layanan",
     links: [
-      { label: "AI WhatsApp Assistant", href: "#layanan" },
-      { label: "Lead Grading & Follow-up", href: "#layanan" },
-      { label: "Daily Business Briefing", href: "#layanan" },
+      { label: "AI WhatsApp Assistant", href: "#layanan-01" },
+      { label: "Prioritas calon pembeli", href: "#layanan-02" },
+      { label: "Ringkasan harian di WhatsApp", href: "#layanan-03" },
     ],
   },
   {
     title: "Perusahaan",
     links: [
-      { label: "Testimoni", href: "#testi" },
+      { label: "Contoh penggunaan", href: "#contoh" },
       { label: "Cara Kerja", href: "#cara" },
       { label: "FAQ", href: "#faq" },
     ],
@@ -463,7 +433,7 @@ export const COMPARE_ROWS: CompareRow[] = [
   { feature: "Paham bahasa natural", values: [true, true, false] },
   { feature: "Nilai & prioritas lead otomatis", values: [true, false, false] },
   { feature: "Laporan bisnis harian", values: [true, false, false] },
-  { feature: "Tidak capek, sakit, atau resign", values: [true, false, true] },
+  { feature: "Penanganan komplain", values: ["Diteruskan ke pemilik", "Ditangani staf", "Tergantung pengaturan"] },
   { feature: "Biaya per bulan", values: ["Mulai Rp199rb", "Rp 1–2 jt+", "Murah tapi kaku"] },
   { feature: "Disetup oleh tim untukmu", values: [true, "—", false] },
 ];
