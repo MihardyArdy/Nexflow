@@ -121,7 +121,7 @@ export function Nav() {
           "fixed inset-0 z-[60] lg:hidden",
           open ? "" : "pointer-events-none"
         )}
-        aria-hidden={!open}
+        aria-hidden={!open} inert={!open}
       >
         <div
           className={cn(

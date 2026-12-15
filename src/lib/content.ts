@@ -51,22 +51,22 @@ export interface ChatMessage {
 }
 
 export const HERO_CHAT: ChatMessage[] = [
-  { side: "in", text: "Halo! Saya mau order 2 kaos polos putih size M 🙏" },
-  { side: "out", text: "Halo kak! Barangnya ready ✅ Total: Rp120.000. Lanjut bayar?" },
-  { side: "in", text: "Iya lanjut, transfer BCA ya" },
-  { side: "out", text: "Siap, Kak. Totalnya Rp120.000. Pesanan menunggu pembayaran. Setelah transfer terverifikasi, kami lanjutkan prosesnya." },
+  { side: "in", text: "Kak, kaos polos putih berapa?" },
+  { side: "out", text: "Rp60.000 per kaos, Kak. Mau ukuran apa?" },
+  { side: "in", text: "Kalau ambil dua ukuran M?" },
+  { side: "out", text: "Dua kaos ukuran M totalnya Rp120.000, Kak." },
 ];
 
 /* ------------------------------ Brands -------------------------------- */
 export const BRANDS = [
   "WhatsApp",
+  "Google Sheets",
+  "Google Calendar",
+  "Telegram",
   "Tokopedia",
   "Shopee",
   "TikTok Shop",
   "Xendit",
-  "Google Sheets",
-  "Moka POS",
-  "Jurnal",
 ] as const;
 
 /* ------------------------------ Problems ------------------------------ */
@@ -326,35 +326,28 @@ export interface Faq {
   a: string;
 }
 
+export const OFFER = {
+  demo: "Demo web gratis. Kamu bisa mencoba langsung dengan data contoh.",
+  whatsapp: {
+    name: "Naya WhatsApp",
+    monthly: "Rp299.000",
+    description: "Pemasangan standar sudah termasuk untuk satu nomor WhatsApp toko dan satu katalog atau daftar pertanyaan umum. Nexflow membantu menyiapkan jawaban dan mengujinya dengan contoh pertanyaan dari tokomu.",
+  },
+  custom: {
+    name: "Otomasi khusus",
+    description: "Bahas pencarian katalog lewat web, rekap stok, draf penawaran, atau integrasi khusus. Estimasi mengikuti pekerjaan, sumber data, dan volume pemakaian.",
+  },
+} as const;
+
 export const FAQS: Faq[] = [
+  { q: "Apakah demo web gratis?", a: OFFER.demo },
   {
-    q: "Apakah saya perlu paham teknologi untuk pakai Nexflow?",
-    a: "Tidak. Tim kami yang setup, training, dan handle integrasi. Kamu hanya perlu cerita kebutuhan bisnis.",
+    q: "Berapa harga Naya WhatsApp dan apa yang termasuk?",
+    a: `${OFFER.whatsapp.monthly}/bulan. ${OFFER.whatsapp.description}`,
   },
-  {
-    q: "Berapa lama proses setup hingga sistem aktif?",
-    a: "Starter selesai dalam 1 hari kerja. Standard 2-3 hari kerja. Premium 5-7 hari kerja tergantung kompleksitas custom workflow yang diminta.",
-  },
-  {
-    q: "Platform apa saja yang bisa diintegrasikan?",
-    a: "WhatsApp Business, Tokopedia, Shopee, TikTok Shop, dan Google Sheets. Integrasi lainnya tersedia untuk paket Premium sesuai kebutuhan bisnis.",
-  },
-  {
-    q: "Apakah bot WhatsApp terlihat seperti manusia?",
-    a: "Ya, AI dilatih dengan gaya bahasa bisnis kamu. Untuk pertanyaan kompleks, bot bisa otomatis eskalasi ke kamu.",
-  },
-  {
-    q: "Bagaimana jika saya ingin berhenti berlangganan?",
-    a: "Tidak ada kontrak jangka panjang. Cancel kapan saja dengan pemberitahuan 30 hari. Data kamu dikembalikan dalam format yang bisa digunakan.",
-  },
-  {
-    q: "Apakah data bisnis saya aman?",
-    a: "Data percakapan kamu hanya digunakan untuk menjalankan sistem Nexflow dan tidak pernah dijual atau dibagikan ke pihak manapun. Kami menggunakan layanan cloud terpercaya dengan standar keamanan tinggi.",
-  },
-  {
-    q: "Apakah ada masa percobaan gratis?",
-    a: "Ya, semua paket bisa dicoba gratis selama 30 hari tanpa kartu kredit. Hubungi kami via WhatsApp untuk mulai trial sekarang.",
-  },
+  { q: "Apakah stok tersinkron dengan marketplace?", a: "Rekap memakai stok dari data terakhir yang tersedia. Sinkronisasi marketplace dan integrasi khusus dibahas saat konsultasi." },
+  { q: "Siapa yang mengirim penawaran ke pelanggan?", a: "Nexflow menyiapkan draf berdasarkan data yang disediakan. Admin memeriksa dan mengirim penawaran." },
+  { q: "Bagaimana harga otomasi khusus ditentukan?", a: OFFER.custom.description },
 ];
 
 /* ------------------------------ Footer -------------------------------- */
@@ -362,15 +355,15 @@ export const FOOTER_COLUMNS = [
   {
     title: "Layanan",
     links: [
-      { label: "AI WhatsApp Assistant", href: "#layanan-01" },
-      { label: "Prioritas calon pembeli", href: "#layanan-02" },
-      { label: "Ringkasan harian di WhatsApp", href: "#layanan-03" },
+      { label: "Naya WhatsApp", href: "#layanan-01" },
+      { label: "Cari produk dan cek stok", href: "#contoh" },
+      { label: "Draf penawaran", href: "#layanan-03" },
     ],
   },
   {
     title: "Perusahaan",
     links: [
-      { label: "Contoh penggunaan", href: "#contoh" },
+      { label: "Demo chat toko kaos", href: "#contoh-chat" },
       { label: "Cara Kerja", href: "#cara" },
       { label: "FAQ", href: "#faq" },
     ],

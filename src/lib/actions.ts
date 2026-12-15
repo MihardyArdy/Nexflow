@@ -3,8 +3,7 @@
 /**
  * Lead-capture server action. Runs only on the server (zero client JS), so the
  * Telegram bot token never reaches the browser. Delivers each lead to Telegram
- * via a single fetch. Degrades gracefully: if the env vars aren't set yet, it
- * logs server-side and still reports success to the visitor.
+ * via a single fetch.
  */
 
 export interface LeadState {
@@ -50,28 +49,21 @@ export async function submitLead(
   const token = process.env.TELEGRAM_BOT_TOKEN;
   const chatId = process.env.TELEGRAM_CHAT_ID;
 
-  if (token && chatId) {
-    try {
-      const res = await fetch(
-        `https://api.telegram.org/bot${token}/sendMessage`,
-        {
-          method: "POST",
-          headers: { "Content-Type": "application/json" },
-          body: JSON.stringify({ chat_id: chatId, text }),
-          cache: "no-store",
-        }
-      );
-      if (!res.ok) {
-        console.error("[lead] Telegram send failed:", res.status, await res.text());
-      }
-    } catch (err) {
-      console.error("[lead] Telegram request error:", err);
-    }
-  } else {
-    // Not configured yet — keep the UX working locally.
-    console.warn("[lead] TELEGRAM_BOT_TOKEN/CHAT_ID not set; lead not delivered:\n" + text);
+  const unavailable: LeadState = {
+    status: "error",
+    message: "Permintaan belum terkirim. Silakan hubungi Nexflow lewat WhatsApp atau nexflow.hq@gmail.com.",
+  };
+  if (!token || !chatId) return unavailable;
+  try {
+    const res = await fetch(`https://api.telegram.org/bot${token}/sendMessage`, {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({ chat_id: chatId, text }),
+      cache: "no-store",
+    });
+    if (!res.ok) return unavailable;
+  } catch {
+    return unavailable;
   }
-
-  // Never expose delivery errors to the visitor.
   return { status: "success", nama };
 }

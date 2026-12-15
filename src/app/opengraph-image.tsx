@@ -1,6 +1,6 @@
 import { ImageResponse } from "next/og";
 
-export const alt = "Nexflow — AI WhatsApp Assistant untuk UMKM Indonesia";
+export const alt = "Nexflow — Asisten AI Naya untuk UMKM Indonesia";
 export const size = { width: 1200, height: 630 };
 export const contentType = "image/png";
 
@@ -62,7 +62,7 @@ export default function OpengraphImage() {
               letterSpacing: -2,
             }}
           >
-            <div style={{ display: "flex" }}>AI WhatsApp Assistant</div>
+            <div style={{ display: "flex" }}>Asisten AI Naya</div>
             <div style={{ display: "flex" }}>
               <span>untuk&nbsp;</span>
               <span style={{ color: "#34d399" }}>UMKM Indonesia</span>
@@ -76,7 +76,7 @@ export default function OpengraphImage() {
 
         {/* footer tags */}
         <div style={{ display: "flex", alignItems: "center", gap: 16 }}>
-          {["Balas <3 detik", "24/7 nonstop", "Coba gratis 30 hari"].map((t) => (
+          {["Katalog", "Stok", "Penawaran"].map((t) => (
             <div
               key={t}
               style={{
