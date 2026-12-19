@@ -329,7 +329,7 @@ export interface Faq {
 export const OFFER = {
   demo: "Demo web gratis. Kamu bisa mencoba langsung dengan data contoh.",
   whatsapp: {
-    name: "Naya WhatsApp",
+    name: "AI Agent WhatsApp",
     monthly: "Rp299.000",
     description: "Pemasangan standar sudah termasuk untuk satu nomor WhatsApp toko dan satu katalog atau daftar pertanyaan umum. Nexflow membantu menyiapkan jawaban dan mengujinya dengan contoh pertanyaan dari tokomu.",
   },
@@ -342,10 +342,10 @@ export const OFFER = {
 export const FAQS: Faq[] = [
   { q: "Apakah demo web gratis?", a: OFFER.demo },
   {
-    q: "Berapa harga Naya WhatsApp dan apa yang termasuk?",
+    q: "Berapa harga AI Agent WhatsApp dan apa yang termasuk?",
     a: `${OFFER.whatsapp.monthly}/bulan. ${OFFER.whatsapp.description}`,
   },
-  { q: "Apakah stok tersinkron dengan marketplace?", a: "Rekap memakai stok dari data terakhir yang tersedia. Sinkronisasi marketplace dan integrasi khusus dibahas saat konsultasi." },
+  { q: "Bagaimana cara kerja rekap stok?", a: "Rekap memakai stok dari data terakhir yang tersedia. Integrasi khusus dibahas saat konsultasi." },
   { q: "Siapa yang mengirim penawaran ke pelanggan?", a: "Nexflow menyiapkan draf berdasarkan data yang disediakan. Admin memeriksa dan mengirim penawaran." },
   { q: "Bagaimana harga otomasi khusus ditentukan?", a: OFFER.custom.description },
 ];
@@ -355,7 +355,7 @@ export const FOOTER_COLUMNS = [
   {
     title: "Layanan",
     links: [
-      { label: "Naya WhatsApp", href: "#layanan-01" },
+      { label: "AI Agent WhatsApp", href: "#layanan-01" },
       { label: "Cari produk dan cek stok", href: "#contoh" },
       { label: "Draf penawaran", href: "#layanan-03" },
     ],

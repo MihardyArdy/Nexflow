@@ -10,7 +10,7 @@ export const organizationSchema = {
   logo: `${SITE_URL}/nexflow-logo.webp`,
   slogan: "Asisten AI untuk kerja harian tim",
   description:
-    "Naya membantu tim mencari produk di katalog, memantau stok, dan menyusun draf penawaran dari aplikasi pilihan usaha.",
+    "Nexflow menyediakan AI Agent WhatsApp dan otomasi sesuai kebutuhan UMKM, seperti pencarian katalog, rekap stok, dan draf penawaran.",
   email: "nexflow.hq@gmail.com",
   areaServed: "Indonesia",
   contactPoint: {
@@ -26,7 +26,7 @@ export const organizationSchema = {
 export const serviceSchema = {
   "@context": "https://schema.org",
   "@type": "Service",
-  name: "Naya dan layanan otomatisasi Nexflow",
+  name: "AI Agent WhatsApp dan otomasi Nexflow",
   serviceType: "Asisten AI untuk operasional usaha",
   description:
     "Asisten katalog, rekap stok, draf penawaran, dan opsi layanan WhatsApp.",

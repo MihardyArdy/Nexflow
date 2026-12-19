@@ -1,6 +1,8 @@
 import { ImageResponse } from "next/og";
+import { readFile } from "node:fs/promises";
+import { join } from "node:path";
 
-export const alt = "Nexflow — Asisten AI Naya untuk UMKM Indonesia";
+export const alt = "Nexflow — AI Agent &amp; Otomasi untuk UMKM Indonesia";
 export const size = { width: 1200, height: 630 };
 export const contentType = "image/png";
 
@@ -9,7 +11,9 @@ export const contentType = "image/png";
  * twitter:image). Rendered at build time — no runtime cost. Satori-safe:
  * flexbox only, no blur/filter.
  */
-export default function OpengraphImage() {
+export default async function OpengraphImage() {
+  const logo = await readFile(join(process.cwd(), "public/icon-192.png"));
+  const logoSrc = `data:image/png;base64,${logo.toString("base64")}`;
   return new ImageResponse(
     (
       <div
@@ -29,22 +33,8 @@ export default function OpengraphImage() {
       >
         {/* brand */}
         <div style={{ display: "flex", alignItems: "center", gap: 18 }}>
-          <div
-            style={{
-              display: "flex",
-              alignItems: "center",
-              justifyContent: "center",
-              width: 64,
-              height: 64,
-              borderRadius: 16,
-              backgroundColor: "#10b981",
-              color: "#04130d",
-              fontSize: 40,
-              fontWeight: 800,
-            }}
-          >
-            N
-          </div>
+          {/* eslint-disable-next-line @next/next/no-img-element -- ImageResponse renders its own image. */}
+          <img src={logoSrc} alt="" width={64} height={64} />
           <div style={{ fontSize: 34, fontWeight: 700, letterSpacing: -1 }}>
             Nexflow
           </div>
@@ -62,14 +52,14 @@ export default function OpengraphImage() {
               letterSpacing: -2,
             }}
           >
-            <div style={{ display: "flex" }}>Asisten AI Naya</div>
+            <div style={{ display: "flex" }}>AI Agent &amp; Otomasi</div>
             <div style={{ display: "flex" }}>
               <span>untuk&nbsp;</span>
               <span style={{ color: "#34d399" }}>UMKM Indonesia</span>
             </div>
           </div>
           <div style={{ display: "flex", fontSize: 30, color: "#a3a3a3", maxWidth: 880 }}>
-            Balas pesan 24/7, follow-up prospek otomatis, dan laporan bisnis
+            AI Agent WhatsApp untuk menjawab pelanggan, serta otomasi
             harian — langsung di WhatsApp.
           </div>
         </div>

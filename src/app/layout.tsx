@@ -15,14 +15,14 @@ export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
   title: "Nexflow — Otomatisasi UMKM",
   description:
-    "Naya membantu tim mencari produk di katalog, memantau stok, dan menyusun draf penawaran dari aplikasi pilihan usaha.",
+    "Nexflow menyediakan AI Agent WhatsApp dan otomasi sesuai kebutuhan UMKM, seperti pencarian katalog, rekap stok, dan draf penawaran.",
   alternates: {
     canonical: "/",
   },
   openGraph: {
     title: "Nexflow — Otomatisasi UMKM",
     description:
-      "Naya membantu tim mencari produk di katalog, memantau stok, dan menyusun draf penawaran dari aplikasi pilihan usaha.",
+      "Nexflow menyediakan AI Agent WhatsApp dan otomasi sesuai kebutuhan UMKM, seperti pencarian katalog, rekap stok, dan draf penawaran.",
     type: "website",
     locale: "id_ID",
     siteName: "Nexflow",
@@ -32,7 +32,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "Nexflow — Otomatisasi UMKM",
     description:
-      "Naya membantu tim mencari produk di katalog, memantau stok, dan menyusun draf penawaran dari aplikasi pilihan usaha.",
+      "Nexflow menyediakan AI Agent WhatsApp dan otomasi sesuai kebutuhan UMKM, seperti pencarian katalog, rekap stok, dan draf penawaran.",
   },
   appleWebApp: {
     capable: true,

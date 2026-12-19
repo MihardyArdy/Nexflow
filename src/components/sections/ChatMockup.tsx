@@ -2,6 +2,7 @@
 
 import { useEffect, useRef, useState } from "react";
 import { Pause, Play } from "lucide-react";
+import Image from "next/image";
 import { HERO_CHAT, type ChatMessage } from "@/lib/content";
 import { cn } from "@/lib/utils";
 
@@ -23,7 +24,7 @@ function Bubble({ side, text }: ChatMessage) {
         ? "self-start rounded-bl-sm border border-white/10 bg-[#254639] text-white"
         : "self-end rounded-br-sm bg-[#cdeac0] text-[#163c2e]"
     )}>
-      <span className="sr-only">{side === "in" ? "Pelanggan" : "Naya"}: </span>
+      <span className="sr-only">{side === "in" ? "Pelanggan" : "AI Agent Nexflow"}: </span>
       {text}
     </div>
   );
@@ -115,9 +116,11 @@ export function ChatMockup() {
     <section id="contoh-chat" ref={demoRef} aria-labelledby="chat-demo-title"
       className="mx-auto w-full max-w-[470px] overflow-hidden rounded-3xl border border-[#315844] bg-[#102e23] text-white shadow-xl lg:mr-0">
       <header className="flex items-center gap-3 border-b border-white/10 bg-[#193c2e] px-4 py-4 sm:px-5">
-        <span aria-hidden="true" className="grid h-10 w-10 shrink-0 place-items-center rounded-full bg-[#cdeac0] font-bold text-[#163c2e]">N</span>
+        <span className="grid h-10 w-10 shrink-0 place-items-center rounded-full bg-[#102e23]">
+          <Image src="/nexflow-logo.webp" alt="" width={28} height={28} />
+        </span>
         <div>
-          <h2 id="chat-demo-title" className="text-base">Naya dari Nexflow</h2>
+          <h2 id="chat-demo-title" className="text-base">AI Agent Nexflow</h2>
           <p className="text-xs text-[#cdeac0]">Demo otomatis · Toko kaos</p>
         </div>
         <button type="button" onClick={() => setPaused(value => !value)}

@@ -24,7 +24,7 @@ export default function TermsPage() {
         {
           heading: "Langganan & Pembayaran",
           body: [
-            "Naya WhatsApp ditagih bulanan. Biaya otomasi khusus mengikuti penawaran yang disepakati.",
+            "AI Agent WhatsApp ditagih bulanan. Biaya otomasi khusus mengikuti penawaran yang disepakati.",
             "Jika harga berubah, pelanggan aktif akan diberi tahu sebelum perubahan berlaku.",
           ],
         },

@@ -1,7 +1,7 @@
 import Image from "next/image";
 import { cn } from "@/lib/utils";
 
-/** Nexflow wordmark with the emerald chevron glyph. */
+/** Nexflow wordmark and teal monogram. */
 export function Logo({
   className,
   priority = false,

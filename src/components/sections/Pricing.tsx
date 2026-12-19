@@ -9,7 +9,7 @@ export function Pricing() {
   return (
     <Section id="harga">
       <Container>
-        <SectionHeading eyebrow="Harga" title="Paket Naya WhatsApp" desc={OFFER.demo} />
+        <SectionHeading eyebrow="Harga" title="Paket AI Agent WhatsApp" desc={OFFER.demo} />
         <div className="mx-auto grid max-w-4xl gap-5 md:grid-cols-[1.3fr_1fr]">
           <article className="flex flex-col rounded-2xl border border-accent/40 bg-bg-3 p-6 sm:p-8">
             <h3 className="text-2xl">{whatsapp.name}</h3>

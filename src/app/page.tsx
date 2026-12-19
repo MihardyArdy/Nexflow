@@ -12,9 +12,9 @@ import { Container } from "@/components/ui/Container";
 import { MessageCircle, Boxes, Files, ArrowDownRight } from "lucide-react";
 
 const services = [
-  { icon: MessageCircle, title: "Naya WhatsApp", audience: "Produk pertama Nexflow", text: "Pelanggan chat ke WhatsApp toko seperti biasa. Naya menjawab dengan katalog dan informasi yang disiapkan tokomu." },
-  { icon: Boxes, title: "Pencarian katalog dan rekap stok", audience: "Toko dan reseller", text: "Cari produk lewat web dan lihat stok berdasarkan data terakhir yang tersedia. Sinkronisasi marketplace dan integrasi khusus dibahas saat konsultasi." },
-  { icon: Files, title: "Draf penawaran", audience: "Percetakan & vendor", text: "Ubah rincian pesanan menjadi draf berdasarkan daftar harga usaha. Admin memeriksa jumlah, harga, dan detail pesanan sebelum mengirim." },
+  { icon: MessageCircle, title: "AI Agent WhatsApp", audience: "Produk utama Nexflow", text: "Pelanggan chat ke WhatsApp toko seperti biasa. AI agent menjawab berdasarkan katalog dan informasi tokomu." },
+  { icon: Boxes, title: "Pencarian katalog dan rekap stok", audience: "Otomasi sesuai kebutuhan", text: "Cari produk lewat web dan lihat stok berdasarkan data terakhir yang tersedia. Integrasi khusus dibahas saat konsultasi." },
+  { icon: Files, title: "Draf penawaran", audience: "Otomasi sesuai kebutuhan", text: "Ubah rincian pesanan menjadi draf berdasarkan daftar harga usaha. Admin memeriksa jumlah, harga, dan detail pesanan sebelum mengirim." },
 ];
 
 export default function Home() {
@@ -23,10 +23,10 @@ export default function Home() {
     <main id="top">
       <section className="bg-[#f5f5e9] text-[#153b2c]">
         <Container className="grid items-center gap-10 py-14 lg:grid-cols-[1.06fr_1fr] lg:gap-16 lg:py-24">
-          <div><p className="mb-5 text-sm font-semibold tracking-wide">Naya dari Nexflow</p>
+          <div><p className="mb-5 text-sm font-semibold tracking-wide">AI Agent &amp; Otomasi untuk UMKM</p>
             <h1 className="max-w-xl text-[clamp(2.75rem,5.8vw,5rem)] leading-[1.04]">Chat toko tetap terbalas <em className="font-instrument font-normal text-[#347653]">meski sudah tutup.</em></h1>
-            <p className="my-6 max-w-lg text-lg leading-relaxed">Naya menjawab pertanyaan pelanggan langsung di WhatsApp toko, mulai dari harga, ukuran, sampai cara pesan, sesuai katalog dan informasi yang kamu berikan.</p>
-            <div className="flex flex-wrap items-center gap-5"><a href="#contoh-chat" className="rounded-full bg-[#174f39] px-5 py-3 font-bold text-white transition-colors hover:bg-[#236445]">Coba demo chat</a><a href="#demo" className="inline-flex items-center gap-2 font-bold underline underline-offset-4">Konsultasi gratis <ArrowDownRight size={16}/></a></div>
+            <p className="my-6 max-w-lg text-lg leading-relaxed">AI Agent WhatsApp dari Nexflow menjawab pertanyaan pelanggan tentang harga, ukuran, dan cara pesan secara otomatis, sesuai katalog dan informasi tokomu.</p>
+            <div className="flex flex-wrap items-center gap-5"><a href="#contoh-chat" className="rounded-full bg-[#174f39] px-5 py-3 font-bold text-white transition-colors hover:bg-[#236445]">Lihat contoh chat</a><a href="#demo" className="inline-flex items-center gap-2 font-bold underline underline-offset-4">Konsultasi gratis <ArrowDownRight size={16}/></a></div>
           </div><ChatMockup />
         </Container>
       </section>
@@ -43,7 +43,7 @@ export default function Home() {
           <CatalogDemo />
         </div>
       </Container></section>
-      <section id="cara" className="bg-[#e8efdf] text-[#183d30]"><Container className="grid gap-8 py-16 md:grid-cols-2"><h2 className="max-w-sm text-display-3">Mulai dari satu pekerjaan rutin.</h2><ol className="list-decimal space-y-4 pl-6 leading-relaxed"><li><strong>Pilih tugasnya.</strong> Tunjukkan contoh katalog, rekap, atau penawaran yang biasa dibuat tim.</li><li><strong>Uji hasilnya.</strong> Coba alurnya dengan data contoh. Admin menilai apakah hasilnya cukup akurat dan membantu.</li><li><strong>Tentukan aksesnya.</strong> Pilih file, aplikasi, dan tindakan yang boleh dijalankan Naya. Integrasi disepakati saat konsultasi.</li></ol></Container></section>
+      <section id="cara" className="bg-[#e8efdf] text-[#183d30]"><Container className="grid gap-8 py-16 md:grid-cols-2"><h2 className="max-w-sm text-display-3">Mulai dari satu pekerjaan rutin.</h2><ol className="list-decimal space-y-4 pl-6 leading-relaxed"><li><strong>Pilih tugasnya.</strong> Tunjukkan contoh katalog, rekap, atau penawaran yang biasa dibuat tim.</li><li><strong>Uji hasilnya.</strong> Coba alurnya dengan data contoh. Admin menilai apakah hasilnya cukup akurat dan membantu.</li><li><strong>Tentukan aksesnya.</strong> Pilih file, aplikasi, dan tindakan yang boleh dijalankan oleh sistem. Integrasi disepakati saat konsultasi.</li></ol></Container></section>
       <Pricing/><FAQ/><LeadSection/>
     </main><Footer/>
   </>;
