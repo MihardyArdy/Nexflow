@@ -1,60 +1,28 @@
 import type { Metadata, Viewport } from "next";
-import {
-  Bricolage_Grotesque,
-  Plus_Jakarta_Sans,
-  Instrument_Serif,
-  JetBrains_Mono,
-} from "next/font/google";
+import localFont from "next/font/local";
 import "./globals.css";
 import { JsonLd } from "@/components/JsonLd";
 import { Analytics } from "@/components/Analytics";
 import { organizationSchema, websiteSchema } from "@/lib/jsonld";
 import { SITE_URL } from "@/lib/constants";
 
-const bricolage = Bricolage_Grotesque({
-  subsets: ["latin"],
-  variable: "--font-bricolage",
-  display: "swap",
-  // Display/headings only use 600 (one card title), 700 (default), 800.
-  weight: ["600", "700", "800"],
-});
-
-const jakarta = Plus_Jakarta_Sans({
-  subsets: ["latin"],
-  variable: "--font-jakarta",
-  display: "swap",
-  weight: ["400", "500", "600", "700"],
-});
-
-const instrument = Instrument_Serif({
-  subsets: ["latin"],
-  variable: "--font-instrument-serif",
-  display: "swap",
-  weight: "400",
-  // Only ever used italic (the headline accent word).
-  style: ["italic"],
-});
-
-const mono = JetBrains_Mono({
-  subsets: ["latin"],
-  variable: "--font-mono",
-  display: "swap",
-  // 400 (plain), 600 (labels), 700 (bold numbers — was faux-bold before).
-  weight: ["400", "600", "700"],
-});
+const bricolage = localFont({ src: "./fonts/bricolage.woff2", variable: "--font-bricolage", weight: "600 800", display: "swap" });
+const jakarta = localFont({ src: "./fonts/jakarta.woff2", variable: "--font-jakarta", weight: "400 700", display: "swap" });
+const instrument = localFont({ src: "./fonts/instrument.woff2", variable: "--font-instrument-serif", style: "italic", display: "swap" });
+const mono = localFont({ src: "./fonts/mono.woff2", variable: "--font-mono", weight: "400 700", display: "swap", preload: false });
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
   title: "Nexflow — Otomatisasi UMKM",
   description:
-    "Spesialis AI WhatsApp Assistant untuk UMKM Indonesia. Balas pesan 24/7, lead follow-up otomatis, dan laporan bisnis harian.",
+    "Nexflow menyediakan AI Agent WhatsApp dan otomasi sesuai kebutuhan UMKM, seperti pencarian katalog, rekap stok, dan draf penawaran.",
   alternates: {
     canonical: "/",
   },
   openGraph: {
     title: "Nexflow — Otomatisasi UMKM",
     description:
-      "Spesialis AI WhatsApp Assistant untuk UMKM Indonesia. Balas pesan 24/7, lead follow-up otomatis, dan laporan bisnis harian.",
+      "Nexflow menyediakan AI Agent WhatsApp dan otomasi sesuai kebutuhan UMKM, seperti pencarian katalog, rekap stok, dan draf penawaran.",
     type: "website",
     locale: "id_ID",
     siteName: "Nexflow",
@@ -64,7 +32,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "Nexflow — Otomatisasi UMKM",
     description:
-      "Spesialis AI WhatsApp Assistant untuk UMKM Indonesia. Balas pesan 24/7, lead follow-up otomatis, dan laporan bisnis harian.",
+      "Nexflow menyediakan AI Agent WhatsApp dan otomasi sesuai kebutuhan UMKM, seperti pencarian katalog, rekap stok, dan draf penawaran.",
   },
   appleWebApp: {
     capable: true,

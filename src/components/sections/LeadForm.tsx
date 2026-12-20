@@ -33,8 +33,8 @@ export function LeadForm() {
           Terima kasih{state.nama ? `, ${state.nama}` : ""}! 🎉
         </h3>
         <p className="max-w-sm text-[14px] leading-relaxed text-fg-muted">
-          Permintaan demo kamu sudah masuk. Tim kami akan menghubungi via
-          WhatsApp dalam beberapa jam ke depan.
+          Permintaan konsultasi kamu sudah masuk. Tim kami akan menghubungi via
+          WhatsApp untuk membahas kebutuhanmu.
         </p>
         <a
           href={waLink(WA_MESSAGES.consult)}
@@ -130,7 +130,7 @@ export function LeadForm() {
         disabled={pending}
         className={buttonClass({ variant: "primary", size: "lg", full: true })}
       >
-        {pending ? "Mengirim…" : "Kirim & Minta Demo Gratis"}
+        {pending ? "Mengirim…" : "Kirim Permintaan Konsultasi"}
       </button>
 
       <p className="text-center text-[12px] text-fg-subtle">

@@ -86,7 +86,7 @@ export function RoiCalculator() {
     <Section id="roi" alt>
       <Container>
         <SectionHeading
-          eyebrow="Kalkulator ROI"
+          eyebrow="Simulasi waktu dan penjualan"
           title={
             <>
               Berapa yang Bisa Kamu{" "}
@@ -161,9 +161,10 @@ export function RoiCalculator() {
               >
                 Wujudkan dengan Nexflow →
               </a>
-              <p className="text-[11px] leading-relaxed text-fg-subtle">
-                *Estimasi ilustratif berdasarkan input kamu, bukan jaminan hasil.
-              </p>
+              <details className="text-left text-sm leading-relaxed text-fg-muted">
+                <summary className="cursor-pointer font-semibold text-fg">Cara menghitung estimasi</summary>
+                <p className="mt-2">Simulasi memakai 26 hari kerja. Waktu dihitung dari jumlah chat × menit per balasan. Proyeksi omzet mengasumsikan 15% chat dapat ditindaklanjuti kembali dan 20% di antaranya menjadi pesanan. Hasil aktual bergantung pada kondisi toko.</p>
+              </details>
             </Card>
           </Reveal>
         </div>

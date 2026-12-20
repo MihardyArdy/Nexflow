@@ -7,9 +7,9 @@ import { Reveal } from "@/components/ui/Reveal";
 import { LeadForm } from "./LeadForm";
 
 const POINTS = [
-  { icon: Zap, text: "Setup cepat — live dalam 1–3 hari kerja." },
-  { icon: Clock, text: "Balas chat 24/7, hemat berjam-jam tiap hari." },
-  { icon: ShieldCheck, text: "Coba gratis 30 hari, tanpa kartu kredit." },
+  { icon: Zap, text: "Pilih satu pekerjaan yang ingin dipercepat." },
+  { icon: Clock, text: "Sebutkan aplikasi yang sudah digunakan tim." },
+  { icon: ShieldCheck, text: "Data contoh cukup untuk diskusi awal." },
 ];
 
 export function LeadSection() {
@@ -17,16 +17,16 @@ export function LeadSection() {
     <Section id="demo">
       <Container>
         <SectionHeading
-          eyebrow="Minta Demo"
+          eyebrow="Kontak"
           title={
             <>
-              Siap Coba{" "}
+              Konsultasi{" "}
               <span className="font-instrument font-normal italic text-gradient">
-                Gratis?
+                gratis
               </span>
             </>
           }
-          desc="Isi data singkat — tim kami langsung menghubungi via WhatsApp untuk demo & setup."
+          desc="Isi formulir untuk dihubungi via WhatsApp, atau kirim kebutuhanmu ke nexflow.hq@gmail.com."
         />
         <div className="mx-auto grid max-w-4xl items-start gap-8 lg:grid-cols-[0.9fr_1.1fr] lg:gap-12">
           <Reveal>

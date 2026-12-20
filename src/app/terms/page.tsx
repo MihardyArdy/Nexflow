@@ -1,3 +1,4 @@
+import { OFFER } from "@/lib/content";
 import type { Metadata } from "next";
 import { LegalPage } from "@/components/ui/LegalPage";
 
@@ -23,14 +24,14 @@ export default function TermsPage() {
         {
           heading: "Langganan & Pembayaran",
           body: [
-            "Layanan ditagih bulanan atau tahunan sesuai paket. Biaya setup (jika ada) ditagih sekali di awal.",
-            "Harga dapat berubah; pelanggan aktif akan diberi tahu sebelum perubahan berlaku.",
+            "AI Agent WhatsApp ditagih bulanan. Biaya otomasi khusus mengikuti penawaran yang disepakati.",
+            "Jika harga berubah, pelanggan aktif akan diberi tahu sebelum perubahan berlaku.",
           ],
         },
         {
-          heading: "Masa Coba Gratis",
+          heading: "Demo Web",
           body: [
-            "Semua paket bisa dicoba gratis selama 30 hari tanpa perlu kartu kredit. Kamu bebas berhenti sebelum masa coba berakhir tanpa biaya.",
+            OFFER.demo,
           ],
         },
         {

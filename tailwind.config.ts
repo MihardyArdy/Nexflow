@@ -65,7 +65,7 @@ const config: Config = {
         "out-back": "cubic-bezier(0.34,1.56,0.64,1)",
       },
       animation: {
-        marquee: "marquee 38s linear infinite",
+        marquee: "marquee 76s linear infinite",
         "fade-up": "fadeUp 0.5s cubic-bezier(0.22,0.61,0.36,1) forwards",
         "typing-1": "typingBounce 1.2s ease-in-out 0s infinite",
         "typing-2": "typingBounce 1.2s ease-in-out 0.2s infinite",
@@ -80,11 +80,11 @@ const config: Config = {
         },
         typingBounce: {
           "0%,60%,100%": { transform: "translateY(0)", opacity: "0.4" },
-          "30%": { transform: "translateY(-4px)", opacity: "1" },
+          "30%": { transform: "translateY(-2px)", opacity: "1" },
         },
         bubbleIn: {
-          from: { opacity: "0", transform: "translateY(8px) scale(0.98)" },
-          to: { opacity: "1", transform: "translateY(0) scale(1)" },
+          from: { opacity: "0", transform: "translateY(5px)" },
+          to: { opacity: "1", transform: "translateY(0)" },
         },
       },
       backgroundImage: {

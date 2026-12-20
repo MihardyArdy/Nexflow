@@ -18,8 +18,7 @@ export function Footer() {
               <Logo />
             </a>
             <p className="mt-4 max-w-[280px] text-[13px] leading-relaxed text-fg-muted">
-              Spesialis AI WhatsApp Assistant untuk UMKM Indonesia. Dari balas
-              pesan, follow-up prospek, hingga laporan bisnis harian.
+              Nexflow merancang asisten AI untuk pekerjaan rutin tim, dari pencarian katalog hingga rekap stok.
             </p>
             <div className="mt-5 flex gap-2">
               {SOCIALS.map((s) => (
@@ -93,13 +92,13 @@ export function Footer() {
               href="/privacy"
               className="transition-colors duration-200 hover:text-fg"
             >
-              Privacy
+              Kebijakan Privasi
             </a>
             <a
               href="/terms"
               className="transition-colors duration-200 hover:text-fg"
             >
-              Terms
+              Ketentuan Layanan
             </a>
           </div>
         </div>

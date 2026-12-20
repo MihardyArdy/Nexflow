@@ -7,7 +7,7 @@ export default function manifest(): MetadataRoute.Manifest {
     name: "Nexflow — Otomatisasi UMKM",
     short_name: "Nexflow",
     description:
-      "Spesialis AI WhatsApp Assistant untuk UMKM Indonesia. Balas pesan 24/7, follow-up prospek otomatis, dan laporan bisnis harian.",
+      "Nexflow menyediakan AI Agent WhatsApp dan otomasi sesuai kebutuhan UMKM, seperti pencarian katalog, rekap stok, dan draf penawaran.",
     start_url: "/",
     display: "standalone",
     background_color: "#050505",

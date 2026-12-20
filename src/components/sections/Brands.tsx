@@ -1,3 +1,7 @@
+"use client";
+
+import { useState } from "react";
+import { Pause, Play } from "lucide-react";
 import Image from "next/image";
 import { BRANDS } from "@/lib/content";
 import { cn } from "@/lib/utils";
@@ -9,60 +13,51 @@ import { cn } from "@/lib/utils";
  * `w` is the display width at the uniform 28px row height (logos are square
  * except Xendit), so next/image gets exact dimensions and skips layout work.
  */
-const LOGOS: Record<string, { src: string; w: number; mono?: boolean }> = {
+const LOGOS: Record<(typeof BRANDS)[number], { src: string; w: number; mono?: boolean }> = {
   WhatsApp: { src: "/logos/whatsapp.svg", w: 28 },
   Tokopedia: { src: "/logos/tokopedia.png", w: 28 },
   Shopee: { src: "/logos/shopee.svg", w: 28 },
   "TikTok Shop": { src: "/logos/tiktok.svg", w: 28, mono: true },
   Xendit: { src: "/logos/xendit.svg", w: 26 },
   "Google Sheets": { src: "/logos/google-sheets.svg", w: 28 },
-  "Moka POS": { src: "/logos/moka.png", w: 28 },
-  Jurnal: { src: "/logos/jurnal.svg", w: 28 },
+  "Google Calendar": { src: "/logos/google-calendar.svg", w: 28 },
+  Telegram: { src: "/logos/telegram.svg", w: 28 },
 };
 
-/**
- * Seamless right-to-left marquee of integration partner logos. The list is
- * duplicated and the track translates by -50%, so the loop never jumps. Pure
- * `transform: translateX` on the compositor thread — no layout/paint per
- * frame, so it stays smooth even on lower-end phones. Logos sit directly on
- * the dark background, normalized to a uniform 28px height.
- */
 export function Brands() {
-  const items = [...BRANDS, ...BRANDS];
+  const [paused, setPaused] = useState(false);
+
   return (
-    <section
-      aria-label="Integrasi platform"
-      className="border-y border-border bg-bg-2 py-9"
-    >
-      <p className="mb-7 px-5 text-center font-mono text-[11px] font-semibold uppercase tracking-[0.2em] text-fg-subtle">
-        Terhubung dengan platform yang sudah kamu pakai
-      </p>
-      <div className="group relative overflow-hidden mask-fade-x">
-        <ul className="flex w-max will-change-transform animate-marquee items-center gap-20 group-hover:[animation-play-state:paused]">
-          {items.map((brand, i) => {
-            const logo = LOGOS[brand];
-            return (
-              <li key={i} className="flex shrink-0 items-center">
-                <Image
-                  src={logo.src}
-                  alt={`Logo ${brand}`}
-                  width={logo.w}
-                  height={28}
-                  quality={85}
-                  loading="lazy"
-                  /* Next's optimizer rejects SVG by default; serve those as-is. */
-                  unoptimized={logo.src.endsWith(".svg")}
-                  style={{ height: 28, width: logo.w }}
-                  className={cn(
-                    "object-contain opacity-75 transition-opacity duration-200 hover:opacity-100",
-                    logo.mono && "brightness-0 invert"
-                  )}
-                  draggable={false}
-                />
-              </li>
-            );
-          })}
-        </ul>
+    <section aria-label="Integrasi platform" className="border-y border-[#355543] bg-[#10291f] py-6 sm:py-8">
+      <div className="mb-5 flex items-center justify-center gap-2 px-5 text-[#c3d8c7]">
+        <p className="text-center font-mono text-[10px] font-semibold uppercase leading-relaxed tracking-[0.14em] sm:text-[11px]">
+          Platform yang bisa dihubungkan · integrasi mengikuti paket
+        </p>
+        <button type="button" onClick={() => setPaused(value => !value)}
+          aria-label={paused ? "Putar animasi logo" : "Jeda animasi logo"}
+          className="grid h-8 w-8 shrink-0 place-items-center rounded-full border border-white/20 hover:bg-white/10 motion-reduce:hidden">
+          {paused ? <Play size={13} aria-hidden /> : <Pause size={13} aria-hidden />}
+        </button>
+      </div>
+      <div className="mask-fade-x mx-auto max-w-[1600px] overflow-hidden motion-reduce:[mask-image:none]">
+        <div className="flex w-max animate-marquee items-center motion-reduce:w-full"
+          style={{ animationPlayState: paused ? "paused" : "running" }}>
+          {[0, 1, 2, 3].map(copy => (
+            <ul key={copy} aria-hidden={copy > 0 || undefined}
+              className={cn("flex shrink-0 items-center", copy === 0 ? "motion-reduce:w-full motion-reduce:flex-wrap motion-reduce:justify-center" : "motion-reduce:hidden")}>
+              {BRANDS.map(brand => {
+                const logo = LOGOS[brand];
+                return (
+                  <li key={brand} className="grid h-10 w-[104px] place-items-center sm:w-28 motion-reduce:w-20">
+                    <Image src={logo.src} alt={brand} width={logo.w} height={28}
+                      unoptimized draggable={false}
+                      className={cn("h-7 object-contain", logo.mono && "brightness-0 invert")} />
+                  </li>
+                );
+              })}
+            </ul>
+          ))}
+        </div>
       </div>
     </section>
   );
