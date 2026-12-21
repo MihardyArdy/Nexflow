@@ -44,7 +44,7 @@ export default function PrivacyPage() {
         {
           heading: "Kontak",
           body: [
-            "Untuk pertanyaan terkait privasi, hubungi kami di nexflow.hq@gmail.com atau via WhatsApp.",
+            "Untuk pertanyaan terkait privasi, hubungi kami di halo@alurnova.biz.id atau via WhatsApp.",
           ],
         },
       ]}
