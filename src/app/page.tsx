@@ -12,7 +12,7 @@ import { Container } from "@/components/ui/Container";
 import { MessageCircle, Boxes, Files, ArrowDownRight } from "lucide-react";
 
 const services = [
-  { icon: MessageCircle, title: "AI Agent WhatsApp", audience: "Produk utama Nexflow", text: "Pelanggan chat ke WhatsApp toko seperti biasa. AI agent menjawab berdasarkan katalog dan informasi tokomu." },
+  { icon: MessageCircle, title: "AI Agent WhatsApp", audience: "Produk utama Alurnova", text: "Pelanggan chat ke WhatsApp toko seperti biasa. AI agent menjawab berdasarkan katalog dan informasi tokomu." },
   { icon: Boxes, title: "Pencarian katalog dan rekap stok", audience: "Otomasi sesuai kebutuhan", text: "Cari produk lewat web dan lihat stok berdasarkan data terakhir yang tersedia. Integrasi khusus dibahas saat konsultasi." },
   { icon: Files, title: "Draf penawaran", audience: "Otomasi sesuai kebutuhan", text: "Ubah rincian pesanan menjadi draf berdasarkan daftar harga usaha. Admin memeriksa jumlah, harga, dan detail pesanan sebelum mengirim." },
 ];
@@ -25,13 +25,13 @@ export default function Home() {
         <Container className="grid items-center gap-10 py-14 lg:grid-cols-[1.06fr_1fr] lg:gap-16 lg:py-24">
           <div><p className="mb-5 text-sm font-semibold tracking-wide">AI Agent &amp; Otomasi untuk UMKM</p>
             <h1 className="max-w-xl text-[clamp(2.75rem,5.8vw,5rem)] leading-[1.04]">Chat toko tetap terbalas <em className="font-instrument font-normal text-[#347653]">meski sudah tutup.</em></h1>
-            <p className="my-6 max-w-lg text-lg leading-relaxed">AI Agent WhatsApp dari Nexflow menjawab pertanyaan pelanggan tentang harga, ukuran, dan cara pesan secara otomatis, sesuai katalog dan informasi tokomu.</p>
+            <p className="my-6 max-w-lg text-lg leading-relaxed">AI Agent WhatsApp dari Alurnova menjawab pertanyaan pelanggan tentang harga, ukuran, dan cara pesan secara otomatis, sesuai katalog dan informasi tokomu.</p>
             <div className="flex flex-wrap items-center gap-5"><a href="#contoh-chat" className="rounded-full bg-[#174f39] px-5 py-3 font-bold text-white transition-colors hover:bg-[#236445]">Lihat contoh chat</a><a href="#demo" className="inline-flex items-center gap-2 font-bold underline underline-offset-4">Konsultasi gratis <ArrowDownRight size={16}/></a></div>
           </div><ChatMockup />
         </Container>
       </section>
       <Brands />
-      <section id="layanan" className="bg-[#102e23]"><Container className="py-16 lg:py-24"><h2 className="text-display-3 text-white">Layanan Nexflow</h2>
+      <section id="layanan" className="bg-[#102e23]"><Container className="py-16 lg:py-24"><h2 className="text-display-3 text-white">Layanan Alurnova</h2>
         <div className="mt-9 grid gap-6 md:grid-cols-3">{services.map(({icon: Icon, title, audience, text}, i) => <article id={`layanan-0${i+1}`} key={title} className="border-t border-[#49705a] pt-5"><Icon size={24} className="mb-5 text-[#b2dba5]" /><p className="text-xs font-bold text-[#b2dba5]">{audience}</p><h3 className="my-2 text-2xl text-white">{title}</h3><p className="leading-relaxed text-[#d2dfd6]">{text}</p></article>)}</div>
         <div className="mt-12 grid items-start gap-6 border-t border-[#49705a] pt-8 md:grid-cols-[1fr_1.4fr]">
           <div>

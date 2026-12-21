@@ -25,7 +25,7 @@ export function FinalCTA() {
               </h2>
               <p className="mt-4 text-pretty leading-relaxed text-fg-muted">
                 Bergabung dengan UMKM yang sudah menghemat waktu dan meningkatkan
-                penjualan dengan Nexflow. Konsultasi pertama gratis, tanpa
+                penjualan dengan Alurnova. Konsultasi pertama gratis, tanpa
                 komitmen.
               </p>
               <div className="mt-8 flex flex-col gap-3 sm:flex-row">

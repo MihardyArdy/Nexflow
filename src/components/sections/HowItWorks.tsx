@@ -18,7 +18,7 @@ export function HowItWorks() {
               </span>
             </>
           }
-          desc="Tidak perlu keahlian teknis. Tim Nexflow menyiapkan alur chat dan integrasi sesuai kebutuhan tokomu."
+          desc="Tidak perlu keahlian teknis. Tim Alurnova menyiapkan alur chat dan integrasi sesuai kebutuhan tokomu."
         />
         <div className="relative grid gap-10 sm:grid-cols-3 sm:gap-6">
           {/* drawn flow connector (desktop) — draws itself on scroll */}

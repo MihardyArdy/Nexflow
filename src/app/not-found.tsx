@@ -8,7 +8,7 @@ export default function NotFound() {
   return (
     <main className="grid min-h-screen place-items-center bg-bg">
       <Container className="flex flex-col items-center gap-5 py-20 text-center">
-        <Link href="/" aria-label="Nexflow beranda">
+        <Link href="/" aria-label="Alurnova beranda">
           <Logo priority />
         </Link>
         <p className="font-display text-[clamp(4rem,14vw,7rem)] font-extrabold leading-none tracking-tightest text-gradient">

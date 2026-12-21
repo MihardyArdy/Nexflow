@@ -159,7 +159,7 @@ export function RoiCalculator() {
                 rel="noopener noreferrer"
                 className={buttonClass({ variant: "primary", full: true })}
               >
-                Wujudkan dengan Nexflow →
+                Wujudkan dengan Alurnova →
               </a>
               <details className="text-left text-sm leading-relaxed text-fg-muted">
                 <summary className="cursor-pointer font-semibold text-fg">Cara menghitung estimasi</summary>

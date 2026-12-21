@@ -147,7 +147,7 @@ body::after {
 }
 
 /* --------------------------------- Logo ---------------------------------- */
-/* The Nexflow mark sits with a soft, static emerald glow that gently
+/* The Alurnova mark sits with a soft, static emerald glow that gently
    brightens on hover. No idle animation — effectively free. */
 .logo-3d__mark {
   filter: drop-shadow(0 0 4px rgba(16, 185, 129, 0.28));

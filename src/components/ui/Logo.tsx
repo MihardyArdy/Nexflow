@@ -1,7 +1,7 @@
 import Image from "next/image";
 import { cn } from "@/lib/utils";
 
-/** Nexflow wordmark and teal monogram. */
+/** Alurnova wordmark and teal monogram. */
 export function Logo({
   className,
   priority = false,
@@ -22,7 +22,7 @@ export function Logo({
       <span className="logo-3d inline-flex h-8 w-8">
         <Image
           src="/nexflow-logo.webp"
-          alt="Nexflow Logo"
+          alt="Alurnova Logo"
           width={32}
           height={32}
           quality={85}
@@ -30,7 +30,7 @@ export function Logo({
           className="logo-3d__mark h-8 w-8"
         />
       </span>
-      Nexflow
+      Alurnova
     </span>
   );
 }

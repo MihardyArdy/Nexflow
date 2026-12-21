@@ -24,7 +24,7 @@ export function LegalPage({
     <>
       <header className="border-b border-border bg-bg/80 backdrop-blur">
         <Container className="flex h-[68px] items-center">
-          <Link href="/" aria-label="Nexflow beranda">
+          <Link href="/" aria-label="Alurnova beranda">
             <Logo priority />
           </Link>
         </Container>

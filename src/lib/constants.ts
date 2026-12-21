@@ -1,6 +1,6 @@
 /** Canonical site URL for metadata, the sitemap, and structured data. */
 export const SITE_URL =
-  process.env.NEXT_PUBLIC_SITE_URL?.replace(/\/$/, "") ?? "https://nexflowcs.online";
+  process.env.NEXT_PUBLIC_SITE_URL?.replace(/\/$/, "") ?? "https://alurnova.biz.id";
 
 /** Single source of truth for the WhatsApp contact + prefilled messages. */
 export const WA_NUMBER = "62882001602406";
@@ -10,7 +10,7 @@ export const WA_DISPLAY = "+62 882-0016-02406";
 
 /** Prefilled WhatsApp messages (kept verbatim from the original site). */
 export const WA_MESSAGES = {
-  consult: "Halo Nexflow, saya ingin konsultasi gratis",
+  consult: "Halo Alurnova, saya ingin konsultasi gratis",
   starter: "Saya tertarik paket Starter",
   standard: "Saya tertarik paket Standard",
   premium: "Saya tertarik paket Premium",

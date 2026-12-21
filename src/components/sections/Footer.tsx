@@ -14,11 +14,11 @@ export function Footer() {
       <Container className="py-14">
         <div className="grid gap-10 sm:grid-cols-2 lg:grid-cols-[2fr_1fr_1fr_1fr]">
           <div>
-            <a href="#top" aria-label="Nexflow beranda">
+            <a href="#top" aria-label="Alurnova beranda">
               <Logo />
             </a>
             <p className="mt-4 max-w-[280px] text-[13px] leading-relaxed text-fg-muted">
-              Nexflow merancang asisten AI untuk pekerjaan rutin tim, dari pencarian katalog hingga rekap stok.
+              Alurnova merancang asisten AI untuk pekerjaan rutin tim, dari pencarian katalog hingga rekap stok.
             </p>
             <div className="mt-5 flex gap-2">
               {SOCIALS.map((s) => (
@@ -86,7 +86,7 @@ export function Footer() {
         </div>
 
         <div className="mt-12 flex flex-col gap-3 border-t border-border pt-6 text-xs text-fg-subtle sm:flex-row sm:items-center sm:justify-between">
-          <span>© 2026 Nexflow. Semua hak dilindungi.</span>
+          <span>© 2026 Alurnova. Semua hak dilindungi.</span>
           <div className="flex gap-5">
             <a
               href="/privacy"

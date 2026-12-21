@@ -2,9 +2,9 @@ import type { Metadata } from "next";
 import { LegalPage } from "@/components/ui/LegalPage";
 
 export const metadata: Metadata = {
-  title: "Kebijakan Privasi — Nexflow",
+  title: "Kebijakan Privasi — Alurnova",
   description:
-    "Bagaimana Nexflow mengumpulkan, menggunakan, dan melindungi data bisnis kamu.",
+    "Bagaimana Alurnova mengumpulkan, menggunakan, dan melindungi data bisnis kamu.",
 };
 
 export default function PrivacyPage() {
@@ -17,14 +17,14 @@ export default function PrivacyPage() {
         {
           heading: "Data yang Kami Kumpulkan",
           body: [
-            "Kami mengumpulkan data yang kamu berikan saat mendaftar dan menggunakan layanan: nama bisnis, nomor WhatsApp, serta pesan dan percakapan yang diproses oleh sistem otomatisasi Nexflow.",
+            "Kami mengumpulkan data yang kamu berikan saat mendaftar dan menggunakan layanan: nama bisnis, nomor WhatsApp, serta pesan dan percakapan yang diproses oleh sistem otomatisasi Alurnova.",
             "Kami tidak mengumpulkan data pribadi sensitif di luar yang dibutuhkan untuk menjalankan layanan.",
           ],
         },
         {
           heading: "Penggunaan Data",
           body: [
-            "Data percakapan kamu hanya digunakan untuk menjalankan sistem Nexflow — membalas pesan, menilai prospek, dan menyusun laporan bisnis untukmu.",
+            "Data percakapan kamu hanya digunakan untuk menjalankan sistem Alurnova — membalas pesan, menilai prospek, dan menyusun laporan bisnis untukmu.",
             "Kami tidak pernah menjual atau membagikan data kamu ke pihak manapun untuk tujuan pemasaran.",
           ],
         },

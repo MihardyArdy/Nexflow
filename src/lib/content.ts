@@ -331,7 +331,7 @@ export const OFFER = {
   whatsapp: {
     name: "AI Agent WhatsApp",
     monthly: "Rp299.000",
-    description: "Pemasangan standar sudah termasuk untuk satu nomor WhatsApp toko dan satu katalog atau daftar pertanyaan umum. Nexflow membantu menyiapkan jawaban dan mengujinya dengan contoh pertanyaan dari tokomu.",
+    description: "Pemasangan standar sudah termasuk untuk satu nomor WhatsApp toko dan satu katalog atau daftar pertanyaan umum. Alurnova membantu menyiapkan jawaban dan mengujinya dengan contoh pertanyaan dari tokomu.",
   },
   custom: {
     name: "Otomasi khusus",
@@ -346,7 +346,7 @@ export const FAQS: Faq[] = [
     a: `${OFFER.whatsapp.monthly}/bulan. ${OFFER.whatsapp.description}`,
   },
   { q: "Bagaimana cara kerja rekap stok?", a: "Rekap memakai stok dari data terakhir yang tersedia. Integrasi khusus dibahas saat konsultasi." },
-  { q: "Siapa yang mengirim penawaran ke pelanggan?", a: "Nexflow menyiapkan draf berdasarkan data yang disediakan. Admin memeriksa dan mengirim penawaran." },
+  { q: "Siapa yang mengirim penawaran ke pelanggan?", a: "Alurnova menyiapkan draf berdasarkan data yang disediakan. Admin memeriksa dan mengirim penawaran." },
   { q: "Bagaimana harga otomasi khusus ditentukan?", a: OFFER.custom.description },
 ];
 
@@ -412,7 +412,7 @@ export const PIPELINE_STAGES: PipelineStage[] = [
 ];
 
 /* ------------------------------ Comparison ---------------------------- */
-export const COMPARE_COLS = ["Nexflow", "CS Manual", "Bot Biasa"] as const;
+export const COMPARE_COLS = ["Alurnova", "CS Manual", "Bot Biasa"] as const;
 
 export interface CompareRow {
   feature: string;

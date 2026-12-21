@@ -11,7 +11,7 @@ export function Advantages() {
       <Container>
         <SectionHeading
           eyebrow="Keunggulan"
-          title="Kenapa Pilih Nexflow?"
+          title="Kenapa Pilih Alurnova?"
           desc="Bukan sekadar tools — kami adalah mitra pertumbuhan bisnis kamu."
         />
         <div className="grid gap-4 sm:grid-cols-2">

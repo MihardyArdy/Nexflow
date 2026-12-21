@@ -15,7 +15,7 @@ export function Comparison() {
           eyebrow="Perbandingan"
           title={
             <>
-              Kenapa Nexflow, Bukan{" "}
+              Kenapa Alurnova, Bukan{" "}
               <span className="font-instrument font-normal italic text-gradient">
                 yang Lain?
               </span>
@@ -28,7 +28,7 @@ export function Comparison() {
             <div className="overflow-x-auto">
               <table className="w-full min-w-[560px] border-collapse text-left tabular-nums">
                 <caption className="sr-only">
-                  Perbandingan Nexflow vs CS Manual vs Bot Biasa
+                  Perbandingan Alurnova vs CS Manual vs Bot Biasa
                 </caption>
                 <thead>
                   <tr className="border-b border-border">

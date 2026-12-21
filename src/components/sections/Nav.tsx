@@ -65,7 +65,7 @@ export function Nav() {
           scrolled ? "h-[60px]" : "h-[68px]"
         )}
       >
-        <a href="#top" aria-label="Nexflow beranda">
+        <a href="#top" aria-label="Alurnova beranda">
           <Logo priority />
         </a>
 

@@ -37,7 +37,7 @@ export async function submitLead(
   }
 
   const text = [
-    "🔔 Lead Baru — Nexflow",
+    "🔔 Lead Baru — Alurnova",
     `👤 Nama: ${nama}`,
     usaha ? `🏪 Usaha: ${usaha}` : null,
     `📱 WhatsApp: ${wa}`,
@@ -51,7 +51,7 @@ export async function submitLead(
 
   const unavailable: LeadState = {
     status: "error",
-    message: "Permintaan belum terkirim. Silakan hubungi Nexflow lewat WhatsApp atau nexflow.hq@gmail.com.",
+    message: "Permintaan belum terkirim. Silakan hubungi Alurnova lewat WhatsApp atau nexflow.hq@gmail.com.",
   };
   if (!token || !chatId) return unavailable;
   try {

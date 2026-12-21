@@ -13,30 +13,30 @@ const mono = localFont({ src: "./fonts/mono.woff2", variable: "--font-mono", wei
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
-  title: "Nexflow — Otomatisasi UMKM",
+  title: "Alurnova — Otomatisasi UMKM",
   description:
-    "Nexflow menyediakan AI Agent WhatsApp dan otomasi sesuai kebutuhan UMKM, seperti pencarian katalog, rekap stok, dan draf penawaran.",
+    "Alurnova menyediakan AI Agent WhatsApp dan otomasi sesuai kebutuhan UMKM, seperti pencarian katalog, rekap stok, dan draf penawaran.",
   alternates: {
     canonical: "/",
   },
   openGraph: {
-    title: "Nexflow — Otomatisasi UMKM",
+    title: "Alurnova — Otomatisasi UMKM",
     description:
-      "Nexflow menyediakan AI Agent WhatsApp dan otomasi sesuai kebutuhan UMKM, seperti pencarian katalog, rekap stok, dan draf penawaran.",
+      "Alurnova menyediakan AI Agent WhatsApp dan otomasi sesuai kebutuhan UMKM, seperti pencarian katalog, rekap stok, dan draf penawaran.",
     type: "website",
     locale: "id_ID",
-    siteName: "Nexflow",
+    siteName: "Alurnova",
     url: SITE_URL,
   },
   twitter: {
     card: "summary_large_image",
-    title: "Nexflow — Otomatisasi UMKM",
+    title: "Alurnova — Otomatisasi UMKM",
     description:
-      "Nexflow menyediakan AI Agent WhatsApp dan otomasi sesuai kebutuhan UMKM, seperti pencarian katalog, rekap stok, dan draf penawaran.",
+      "Alurnova menyediakan AI Agent WhatsApp dan otomasi sesuai kebutuhan UMKM, seperti pencarian katalog, rekap stok, dan draf penawaran.",
   },
   appleWebApp: {
     capable: true,
-    title: "Nexflow",
+    title: "Alurnova",
     statusBarStyle: "black-translucent",
   },
 };

@@ -4,10 +4,10 @@ import type { MetadataRoute } from "next";
  *  an app-like standalone display, themed splash, and proper icons. */
 export default function manifest(): MetadataRoute.Manifest {
   return {
-    name: "Nexflow — Otomatisasi UMKM",
-    short_name: "Nexflow",
+    name: "Alurnova — Otomatisasi UMKM",
+    short_name: "Alurnova",
     description:
-      "Nexflow menyediakan AI Agent WhatsApp dan otomasi sesuai kebutuhan UMKM, seperti pencarian katalog, rekap stok, dan draf penawaran.",
+      "Alurnova menyediakan AI Agent WhatsApp dan otomasi sesuai kebutuhan UMKM, seperti pencarian katalog, rekap stok, dan draf penawaran.",
     start_url: "/",
     display: "standalone",
     background_color: "#050505",

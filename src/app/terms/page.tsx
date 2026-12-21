@@ -3,9 +3,9 @@ import type { Metadata } from "next";
 import { LegalPage } from "@/components/ui/LegalPage";
 
 export const metadata: Metadata = {
-  title: "Syarat & Ketentuan — Nexflow",
+  title: "Syarat & Ketentuan — Alurnova",
   description:
-    "Syarat penggunaan layanan otomatisasi WhatsApp Nexflow untuk UMKM.",
+    "Syarat penggunaan layanan otomatisasi WhatsApp Alurnova untuk UMKM.",
 };
 
 export default function TermsPage() {
@@ -13,12 +13,12 @@ export default function TermsPage() {
     <LegalPage
       title="Syarat & Ketentuan"
       updated="15 Juni 2026"
-      intro="Dengan menggunakan layanan Nexflow, kamu menyetujui syarat dan ketentuan berikut."
+      intro="Dengan menggunakan layanan Alurnova, kamu menyetujui syarat dan ketentuan berikut."
       sections={[
         {
           heading: "Layanan",
           body: [
-            "Nexflow menyediakan layanan AI WhatsApp Assistant dan otomatisasi terkait untuk UMKM. Cakupan fitur mengikuti paket yang kamu pilih.",
+            "Alurnova menyediakan layanan AI WhatsApp Assistant dan otomatisasi terkait untuk UMKM. Cakupan fitur mengikuti paket yang kamu pilih.",
           ],
         },
         {
@@ -43,7 +43,7 @@ export default function TermsPage() {
         {
           heading: "Batasan Tanggung Jawab",
           body: [
-            "Nexflow berupaya menjaga layanan berjalan andal, namun tidak bertanggung jawab atas kerugian tidak langsung yang timbul dari gangguan layanan pihak ketiga (mis. WhatsApp atau platform marketplace).",
+            "Alurnova berupaya menjaga layanan berjalan andal, namun tidak bertanggung jawab atas kerugian tidak langsung yang timbul dari gangguan layanan pihak ketiga (mis. WhatsApp atau platform marketplace).",
           ],
         },
         {

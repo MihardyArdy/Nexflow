@@ -24,7 +24,7 @@ function Bubble({ side, text }: ChatMessage) {
         ? "self-start rounded-bl-sm border border-white/10 bg-[#254639] text-white"
         : "self-end rounded-br-sm bg-[#cdeac0] text-[#163c2e]"
     )}>
-      <span className="sr-only">{side === "in" ? "Pelanggan" : "AI Agent Nexflow"}: </span>
+      <span className="sr-only">{side === "in" ? "Pelanggan" : "AI Agent Alurnova"}: </span>
       {text}
     </div>
   );
@@ -120,7 +120,7 @@ export function ChatMockup() {
           <Image src="/nexflow-logo.webp" alt="" width={28} height={28} />
         </span>
         <div>
-          <h2 id="chat-demo-title" className="text-base">AI Agent Nexflow</h2>
+          <h2 id="chat-demo-title" className="text-base">AI Agent Alurnova</h2>
           <p className="text-xs text-[#cdeac0]">Demo otomatis · Toko kaos</p>
         </div>
         <button type="button" onClick={() => setPaused(value => !value)}

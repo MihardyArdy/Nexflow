@@ -5,12 +5,12 @@ import { FAQS } from "./content";
 export const organizationSchema = {
   "@context": "https://schema.org",
   "@type": "Organization",
-  name: "Nexflow",
+  name: "Alurnova",
   url: SITE_URL,
   logo: `${SITE_URL}/nexflow-logo.webp`,
   slogan: "Asisten AI untuk kerja harian tim",
   description:
-    "Nexflow menyediakan AI Agent WhatsApp dan otomasi sesuai kebutuhan UMKM, seperti pencarian katalog, rekap stok, dan draf penawaran.",
+    "Alurnova menyediakan AI Agent WhatsApp dan otomasi sesuai kebutuhan UMKM, seperti pencarian katalog, rekap stok, dan draf penawaran.",
   email: "nexflow.hq@gmail.com",
   areaServed: "Indonesia",
   contactPoint: {
@@ -26,11 +26,11 @@ export const organizationSchema = {
 export const serviceSchema = {
   "@context": "https://schema.org",
   "@type": "Service",
-  name: "AI Agent WhatsApp dan otomasi Nexflow",
+  name: "AI Agent WhatsApp dan otomasi Alurnova",
   serviceType: "Asisten AI untuk operasional usaha",
   description:
     "Asisten katalog, rekap stok, draf penawaran, dan opsi layanan WhatsApp.",
-  provider: { "@type": "Organization", name: "Nexflow", url: SITE_URL },
+  provider: { "@type": "Organization", name: "Alurnova", url: SITE_URL },
   areaServed: { "@type": "Country", name: "Indonesia" },
 };
 
@@ -38,7 +38,7 @@ export const serviceSchema = {
 export const websiteSchema = {
   "@context": "https://schema.org",
   "@type": "WebSite",
-  name: "Nexflow",
+  name: "Alurnova",
   url: SITE_URL,
   inLanguage: "id-ID",
 };

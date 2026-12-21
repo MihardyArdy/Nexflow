@@ -39,7 +39,7 @@ export function Hero() {
             <Reveal delay={150}>
               <p className="mt-5 max-w-[480px] text-pretty text-[15px] leading-relaxed text-fg-muted sm:text-[17px]">
                 Tinggalkan rutinitas balas chat manual. AI WhatsApp Assistant
-                Nexflow bekerja 24/7 — dari balas pesan & follow-up prospek,
+                Alurnova bekerja 24/7 — dari balas pesan & follow-up prospek,
                 hingga laporan bisnis harian.
               </p>
             </Reveal>
