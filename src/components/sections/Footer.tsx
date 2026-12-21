@@ -70,10 +70,10 @@ export function Footer() {
               </li>
               <li>
                 <a
-                  href="mailto:nexflow.hq@gmail.com"
+                  href="mailto:halo@alurnova.biz.id"
                   className="text-[13px] text-fg-muted transition-colors duration-200 hover:text-fg"
                 >
-                  nexflow.hq@gmail.com
+                  halo@alurnova.biz.id
                 </a>
               </li>
               <li>
