@@ -50,7 +50,7 @@ export default function TermsPage() {
         {
           heading: "Kontak",
           body: [
-            "Pertanyaan tentang syarat ini? Hubungi nexflow.hq@gmail.com atau via WhatsApp.",
+            "Pertanyaan tentang syarat ini? Hubungi halo@alurnova.biz.id atau via WhatsApp.",
           ],
         },
       ]}
