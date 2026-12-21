@@ -26,7 +26,7 @@ export function LeadSection() {
               </span>
             </>
           }
-          desc="Isi formulir untuk dihubungi via WhatsApp, atau kirim kebutuhanmu ke nexflow.hq@gmail.com."
+          desc="Isi formulir untuk dihubungi via WhatsApp, atau kirim kebutuhanmu ke halo@alurnova.biz.id."
         />
         <div className="mx-auto grid max-w-4xl items-start gap-8 lg:grid-cols-[0.9fr_1.1fr] lg:gap-12">
           <Reveal>
