@@ -3,6 +3,7 @@ import type { Metadata } from "next";
 import { LegalPage } from "@/components/ui/LegalPage";
 
 export const metadata: Metadata = {
+  alternates: { canonical: "/terms" },
   title: "Syarat & Ketentuan — Alurnova",
   description:
     "Syarat penggunaan layanan otomatisasi WhatsApp Alurnova untuk UMKM.",
