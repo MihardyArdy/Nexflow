@@ -7,7 +7,7 @@ export const organizationSchema = {
   "@type": "Organization",
   name: "Alurnova",
   url: SITE_URL,
-  logo: `${SITE_URL}/nexflow-logo.webp`,
+  logo: `${SITE_URL}/alurnova-logo-512.webp`,
   slogan: "Asisten AI untuk kerja harian tim",
   description:
     "Alurnova menyediakan AI Agent WhatsApp dan otomasi sesuai kebutuhan UMKM, seperti pencarian katalog, rekap stok, dan draf penawaran.",

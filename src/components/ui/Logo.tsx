@@ -21,7 +21,7 @@ export function Logo({
           untouched (same webp) and only gets a GPU transform animation. */}
       <span className="logo-3d inline-flex h-8 w-8">
         <Image
-          src="/nexflow-logo.webp"
+          src="/alurnova-logo-512.webp"
           alt="Alurnova Logo"
           width={32}
           height={32}

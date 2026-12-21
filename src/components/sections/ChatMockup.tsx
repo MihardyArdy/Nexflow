@@ -117,7 +117,7 @@ export function ChatMockup() {
       className="mx-auto w-full max-w-[470px] overflow-hidden rounded-3xl border border-[#315844] bg-[#102e23] text-white shadow-xl lg:mr-0">
       <header className="flex items-center gap-3 border-b border-white/10 bg-[#193c2e] px-4 py-4 sm:px-5">
         <span className="grid h-10 w-10 shrink-0 place-items-center rounded-full bg-[#102e23]">
-          <Image src="/nexflow-logo.webp" alt="" width={28} height={28} />
+          <Image src="/alurnova-logo-512.webp" alt="" width={28} height={28} />
         </span>
         <div>
           <h2 id="chat-demo-title" className="text-base">AI Agent Alurnova</h2>
