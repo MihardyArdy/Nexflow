@@ -11,7 +11,7 @@ export const organizationSchema = {
   slogan: "Asisten AI untuk kerja harian tim",
   description:
     "Alurnova menyediakan AI Agent WhatsApp dan otomasi sesuai kebutuhan UMKM, seperti pencarian katalog, rekap stok, dan draf penawaran.",
-  email: "nexflow.hq@gmail.com",
+  email: "halo@alurnova.biz.id",
   areaServed: "Indonesia",
   contactPoint: {
     "@type": "ContactPoint",
